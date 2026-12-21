@@ -4,4 +4,12 @@
 <p>Short animated stories about Zhora the raccoon and his grandma. The cartoons are made with AI tools and are labelled as AI-generated.</p>
 <p>Zhora Publisher is our own internal tool: it uploads the episodes we make to our own accounts on Instagram, YouTube and TikTok. It does not serve other users.</p>
 <p>Watch: <a href="https://www.instagram.com/zhora.enot/">Instagram</a> · <a href="https://www.youtube.com/@ZhoraEnot">YouTube</a></p>
+<h2>Zhora in numbers</h2>
+<table id="stats" style="border-collapse:collapse"><tr><th style="text-align:left;padding:4px 16px 4px 0">Platform</th><th style="padding:4px 16px">Followers</th><th style="padding:4px 16px">Views</th></tr></table>
+<p id="upd" style="color:#777;font-size:14px"></p>
+<script>
+fetch('stats.json?'+Date.now()).then(r=>r.json()).then(d=>{const t=document.getElementById('stats');const f=n=>n==null?'—':n.toLocaleString('en');
+[['YouTube',d.youtube.subscribers,d.youtube.views],['Instagram',d.instagram.followers,d.instagram.views],['TikTok',d.tiktok.followers,d.tiktok.views]].forEach(([n,a,b])=>{const r=t.insertRow();r.innerHTML='<td style="padding:4px 16px 4px 0">'+n+'</td><td style="padding:4px 16px;text-align:right">'+f(a)+'</td><td style="padding:4px 16px;text-align:right">'+f(b)+'</td>'});
+document.getElementById('upd').textContent=d.updated?'Updated '+new Date(d.updated).toLocaleString():'Not updated yet';});
+</script>
 <p>Contact: enotzhora@gmail.com</p></body></html>
