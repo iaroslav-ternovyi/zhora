@@ -8,7 +8,7 @@
 <p id="upd" style="color:#777;font-size:14px"></p>
 <script>
 fetch('https://api.github.com/repos/iaroslav-ternovyi/zhora/contents/stats.json?ref=main',{headers:{Accept:'application/vnd.github.raw+json'},cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).catch(()=>fetch('stats.json?'+Date.now()).then(r=>r.json())).then(d=>{const t=document.getElementById('stats');const f=n=>n==null?'—':n.toLocaleString('en');
-[['YouTube','https://www.youtube.com/@ZhoraEnot',d.youtube.subscribers,d.youtube.views],['Instagram','https://www.instagram.com/zhora.enot/',d.instagram.followers,d.instagram.views],['TikTok','https://www.tiktok.com/@zhora.enot',d.tiktok.followers,d.tiktok.views]].forEach(([n,u,a,b])=>{const r=t.insertRow();r.innerHTML='<td style="padding:4px 16px 4px 0"><a href="'+u+'">'+n+'</a></td><td style="padding:4px 16px;text-align:right">'+f(a)+'</td><td style="padding:4px 16px;text-align:right">'+f(b)+'</td>'});
+[['YouTube','https://www.youtube.com/@normaldaytown',d.youtube.subscribers,d.youtube.views],['Instagram','https://www.instagram.com/normaldaytown/',d.instagram.followers,d.instagram.views],['TikTok','https://www.tiktok.com/@normaldaytown',d.tiktok.followers,d.tiktok.views]].forEach(([n,u,a,b])=>{const r=t.insertRow();r.innerHTML='<td style="padding:4px 16px 4px 0"><a href="'+u+'">'+n+'</a></td><td style="padding:4px 16px;text-align:right">'+f(a)+'</td><td style="padding:4px 16px;text-align:right">'+f(b)+'</td>'});
 document.getElementById('upd').textContent=d.updated?'Last change '+new Date(d.updated).toLocaleString()+' · checked every 5 minutes':'Not updated yet';});
 </script>
 <p>Contact: enotzhora@gmail.com</p></body></html>
