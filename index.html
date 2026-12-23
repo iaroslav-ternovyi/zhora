@@ -1,14 +1,14 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Normal Day Town</title><link rel="stylesheet" href="style.css"></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zhora & Grandma</title><link rel="stylesheet" href="style.css"></head><body>
 <nav><a href="./">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
-<img src="goose.jpg" alt="A goose in a brown suit"><h1>Normal Day Town</h1>
-<p>Short absurd films from a town where nobody is surprised. The channels are also home to <b>Zhora & Grandma</b>, short animated stories about Zhora the raccoon and his grandma. All videos are made with AI tools and are labelled as AI-generated.</p>
-<p>Zhora Publisher is our own internal tool: it uploads the videos we make to our own accounts on Instagram, YouTube and TikTok, using the YouTube API Services, the Instagram Graph API and the TikTok Content Posting API. It does not serve other users. See our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>.</p>
-<h2>Our channels</h2>
+<img src="zhora.png" alt="Zhora the raccoon"><h1>Zhora & Grandma</h1>
+<p>Short animated stories about Zhora the raccoon and his grandma. The cartoons are made with AI tools and are labelled as AI-generated.</p>
+<p>Zhora Publisher is our own internal tool: it uploads the episodes we make to our own accounts on Instagram, YouTube and TikTok, using the YouTube API Services, the Instagram Graph API and the TikTok Content Posting API. It does not serve other users. See our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>.</p>
+<h2>Zhora in numbers</h2>
 <table id="stats" style="border-collapse:collapse"><tr><th style="text-align:left;padding:4px 16px 4px 0">Platform</th><th style="padding:4px 16px">Followers</th><th style="padding:4px 16px">Views</th></tr></table>
 <p id="upd" style="color:#777;font-size:14px"></p>
 <script>
 fetch('https://api.github.com/repos/iaroslav-ternovyi/zhora/contents/stats.json?ref=main',{headers:{Accept:'application/vnd.github.raw+json'},cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).catch(()=>fetch('stats.json?'+Date.now()).then(r=>r.json())).then(d=>{const t=document.getElementById('stats');const f=n=>n==null?'—':n.toLocaleString('en');
-[['YouTube','https://www.youtube.com/@normaldaytown',d.youtube.subscribers,d.youtube.views],['Instagram','https://www.instagram.com/normaldaytown/',d.instagram.followers,d.instagram.views],['TikTok','https://www.tiktok.com/@normaldaytown',d.tiktok.followers,d.tiktok.views]].forEach(([n,u,a,b])=>{const r=t.insertRow();r.innerHTML='<td style="padding:4px 16px 4px 0"><a href="'+u+'">'+n+'</a></td><td style="padding:4px 16px;text-align:right">'+f(a)+'</td><td style="padding:4px 16px;text-align:right">'+f(b)+'</td>'});
+[['YouTube','https://www.youtube.com/@ZhoraEnot',d.youtube.subscribers,d.youtube.views],['Instagram','https://www.instagram.com/zhora.enot/',d.instagram.followers,d.instagram.views],['TikTok','https://www.tiktok.com/@normaldaytown',d.tiktok.followers,d.tiktok.views]].forEach(([n,u,a,b])=>{const r=t.insertRow();r.innerHTML='<td style="padding:4px 16px 4px 0"><a href="'+u+'">'+n+'</a></td><td style="padding:4px 16px;text-align:right">'+f(a)+'</td><td style="padding:4px 16px;text-align:right">'+f(b)+'</td>'});
 document.getElementById('upd').textContent=d.updated?'Last change '+new Date(d.updated).toLocaleString()+' · checked every 5 minutes':'Not updated yet';});
 </script>
 <p>Contact: enotzhora@gmail.com</p></body></html>
